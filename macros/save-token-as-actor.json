@@ -1,0 +1,30 @@
+{
+  "name": "Сохранить Токен как нового Актёра",
+  "type": "script",
+  "author": "SLYaIpZUpgpZEx9L",
+  "img": "icons/svg/aura.svg",
+  "scope": "global",
+  "command": "// Token → Actor: сохраняет выделенный токен как нового актёра\n// в папку \"БЫСТРЫЕ NPC\" (создаст, если её нет) и выключает random adjectives.\n\n(async () => {\n  const token = canvas.tokens?.controlled?.[0];\n  if (!token) {\n    ui.notifications.warn(\"Сначала выдели токен на сцене.\");\n    return;\n  }\n\n  const actor = token.actor;\n  if (!actor) {\n    ui.notifications.error(\"У токена нет связанного актёра.\");\n    return;\n  }\n\n  // Найти (или создать) папку в корне\n  const FOLDER_NAME = \"БЫСТРЫЕ NPC\";\n  let folder = game.folders.find(\n    f => f.type === \"Actor\" && f.name === FOLDER_NAME && !f.folder\n  );\n  if (!folder) {\n    folder = await Folder.create({\n      name: FOLDER_NAME,\n      type: \"Actor\",\n      parent: null,\n      sorting: \"a\"\n    });\n  }\n\n  // Берём полные данные актёра (включая правки на токене)\n  const actorData = actor.toObject();\n\n  // Имя и картинка — как на токене сейчас\n  actorData.name = token.document.name || actor.name;\n  actorData.img = token.document.texture?.src || actorData.img;\n\n  // Настраиваем prototypeToken\n  actorData.prototypeToken = foundry.utils.mergeObject(\n    actorData.prototypeToken ?? {},\n    {\n      name: token.document.name,\n      texture: { src: token.document.texture?.src },\n      width: token.document.width,\n      height: token.document.height,\n      // выключаем «Добавление случайных прилагательных»\n      randomImg: false,\n      // заодно выключим «Добавление порядкового номера», если было\n      prependAdjective: false\n    },\n    { inplace: false }\n  );\n\n  // Чистим служебные поля\n  delete actorData._id;\n  delete actorData.sort;\n  actorData.folder = folder.id;\n\n  const created = await Actor.create(actorData);\n  if (created) {\n    ui.notifications.info(`Актёр «${created.name}» сохранён в «${FOLDER_NAME}».`);\n    created.sheet?.render(true);\n  }\n})();",
+  "folder": "1dew8mS8hz2SzOtP",
+  "flags": {},
+  "_stats": {
+    "compendiumSource": "Macro.WnoFY2KykpnZZt7g",
+    "duplicateSource": null,
+    "exportSource": {
+      "worldId": "osnovnoj-mir-dnd",
+      "uuid": "Macro.WnoFY2KykpnZZt7g",
+      "coreVersion": "13.351",
+      "systemId": "dnd5e",
+      "systemVersion": "5.2.2"
+    },
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.2.2",
+    "createdTime": 1776547744607,
+    "modifiedTime": 1777225201284,
+    "lastModifiedBy": "SLYaIpZUpgpZEx9L"
+  },
+  "ownership": {
+    "default": 0
+  }
+}

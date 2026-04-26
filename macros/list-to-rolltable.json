@@ -1,0 +1,30 @@
+{
+  "name": "Создание таблицы из списка",
+  "type": "script",
+  "author": "SLYaIpZUpgpZEx9L",
+  "img": "icons/svg/book.svg",
+  "scope": "global",
+  "command": "(async () => {\n  const input = await new Promise((resolve) => {\n    new Dialog({\n      title: \"Создание Rollable Table\",\n      content: `\n        <form>\n          <div class=\"form-group\">\n            <label>Название таблицы:</label>\n            <input type=\"text\" name=\"n\" value=\"Мужские имена d100\" autofocus/>\n          </div>\n          <div class=\"form-group\">\n            <label>Формула:</label>\n            <input type=\"text\" name=\"f\" value=\"1d100\"/>\n          </div>\n          <div class=\"form-group\">\n            <label>Список (по одному результату на строку):</label>\n            <textarea name=\"list\" rows=\"14\" style=\"width:100%;\"></textarea>\n          </div>\n        </form>`,\n      buttons: {\n        ok: {\n          label: \"Создать\",\n          callback: (html) => resolve({\n            name: html.find('[name=\"n\"]').val().trim(),\n            formula: html.find('[name=\"f\"]').val().trim() || \"1d100\",\n            list: html.find('[name=\"list\"]').val()\n          })\n        },\n        cancel: { label: \"Отмена\", callback: () => resolve(null) }\n      },\n      default: \"ok\"\n    }, { width: 520 }).render(true);\n  });\n\n  if (!input) return;\n\n  // Нормализуем: убираем BOM, \\r, пустые строки, дубли пробелов\n  const items = input.list\n    .replace(/\\uFEFF/g, \"\")\n    .split(/\\r?\\n/)\n    .map(s => s.replace(/\\s+/g, \" \").trim())\n    .filter(Boolean);\n\n  if (!items.length) return ui.notifications.warn(\"Пустой список.\");\n\n  // Парсим максимум из формулы (1d100 → 100). Если формула сложная — берём длину списка.\n  const m = input.formula.match(/d(\\d+)/i);\n  const max = m ? Number(m[1]) : items.length;\n\n  // TEXT-тип: в v12 это строка \"text\", в v11 — число 0. Берём из CONST.\n  const TEXT_TYPE = CONST.TABLE_RESULT_TYPES?.TEXT ?? \"text\";\n\n  // Распределяем диапазоны 1..max равномерно\n  const n = items.length;\n  const results = items.map((text, i) => {\n    const lo = Math.floor((i * max) / n) + 1;\n    let hi = Math.floor(((i + 1) * max) / n);\n    if (hi < lo) hi = lo;\n    return {\n      type: TEXT_TYPE,\n      text: String(text),\n      weight: 1,\n      range: [Number(lo), Number(hi)],\n      drawn: false\n    };\n  });\n\n  const table = await RollTable.create({\n    name: input.name,\n    formula: input.formula,\n    replacement: true,\n    displayRoll: true,\n    results\n  });\n\n  if (!table) return ui.notifications.error(\"Не удалось создать таблицу. Смотри консоль (F12).\");\n\n  // На случай, если отдельные results не прошли валидацию при create — досоздадим их отдельно\n  const created = table.results?.size ?? 0;\n  if (created < results.length) {\n    const missing = results.slice(created);\n    try {\n      await table.createEmbeddedDocuments(\"TableResult\", missing);\n    } catch (e) {\n      console.error(\"TableResult create error:\", e);\n    }\n  }\n\n  table.sheet.render(true);\n  ui.notifications.info(`Таблица \"${input.name}\" создана: ${items.length} строк.`);\n})();",
+  "folder": "1dew8mS8hz2SzOtP",
+  "flags": {},
+  "_stats": {
+    "compendiumSource": "Macro.am3e3Oli8tO1RFNi",
+    "duplicateSource": null,
+    "exportSource": {
+      "worldId": "osnovnoj-mir-dnd",
+      "uuid": "Macro.am3e3Oli8tO1RFNi",
+      "coreVersion": "13.351",
+      "systemId": "dnd5e",
+      "systemVersion": "5.2.2"
+    },
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.2.2",
+    "createdTime": 1776429869966,
+    "modifiedTime": 1777225235681,
+    "lastModifiedBy": "SLYaIpZUpgpZEx9L"
+  },
+  "ownership": {
+    "default": 0
+  }
+}

@@ -1,0 +1,2401 @@
+{
+  "name": "Случайный сюжетный крючек у NPC!",
+  "formula": "1d100",
+  "replacement": true,
+  "displayRoll": true,
+  "results": [
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        1,
+        1
+      ],
+      "drawn": false,
+      "description": "У близкого родственника тяжёлая болезнь, а лекарство достают только в опасных местах",
+      "_id": "zTapaCSnFahqTJcG",
+      "name": "",
+      "img": "icons/svg/d20-black.svg",
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.2.2",
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        1,
+        1
+      ],
+      "drawn": false,
+      "description": "Пропал младший из семьи — ушёл и не вернулся",
+      "_id": "U4Hpa6y1yrXkw3ON",
+      "name": "",
+      "img": "icons/svg/d20-black.svg",
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.2.2",
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        2,
+        2
+      ],
+      "drawn": false,
+      "description": "Снятся кошмары, повторяющиеся слово в слово каждую ночь",
+      "_id": "WKuh2SerTLFHo0Qk",
+      "name": "",
+      "img": "icons/svg/d20-black.svg",
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.2.2",
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        3,
+        3
+      ],
+      "drawn": false,
+      "description": "Должен сумму, которую не сможет отдать до следующего срока",
+      "_id": "RfvsnnJGWq6QeOPl",
+      "name": "",
+      "img": "icons/svg/d20-black.svg",
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.2.2",
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        4,
+        4
+      ],
+      "drawn": false,
+      "description": "Получил угрожающее письмо без подписи",
+      "_id": "BzNxvyHmoH0V6yJS",
+      "name": "",
+      "img": "icons/svg/d20-black.svg",
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.2.2",
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        5,
+        5
+      ],
+      "drawn": false,
+      "description": "В дом/жильё повадился кто-то лазить по ночам, но ничего не пропадает",
+      "_id": "Bpy7SqRjaHCPRWEp",
+      "name": "",
+      "img": "icons/svg/d20-black.svg",
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.2.2",
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        6,
+        6
+      ],
+      "drawn": false,
+      "description": "Наследство, которое никто не хочет принимать, и этот NPC не исключение",
+      "_id": "MXaRLpatdkPJo3Ey",
+      "name": "",
+      "img": "icons/svg/d20-black.svg",
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.2.2",
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        7,
+        7
+      ],
+      "drawn": false,
+      "description": "Потерял фамильную вещь, стыдится признаться и ищет тихо",
+      "_id": "DOimgWi2sCD4wJYz",
+      "name": "",
+      "img": "icons/svg/d20-black.svg",
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.2.2",
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        8,
+        8
+      ],
+      "drawn": false,
+      "description": "Верный питомец/рабочее животное исчез, а без него работа стоит",
+      "_id": "IGMBsh67dV1R4PO7",
+      "name": "",
+      "img": "icons/svg/d20-black.svg",
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.2.2",
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        9,
+        9
+      ],
+      "drawn": false,
+      "description": "Бывший друг/партнёр шантажирует прошлым",
+      "_id": "I5ian9sS2rOHChzo",
+      "name": "",
+      "img": "icons/svg/d20-black.svg",
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.2.2",
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        10,
+        10
+      ],
+      "drawn": false,
+      "description": "Слышит голоса из старого колодца/подвала/дымохода",
+      "_id": "MI5gBBtCGw02jLiD",
+      "name": "",
+      "img": "icons/svg/d20-black.svg",
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.2.2",
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        11,
+        11
+      ],
+      "drawn": false,
+      "description": "Нашёл карту, не умеет её читать, боится нести грамотным",
+      "_id": "SQjJwJHSOVU45emG",
+      "name": "",
+      "img": "icons/svg/d20-black.svg",
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.2.2",
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        12,
+        12
+      ],
+      "drawn": false,
+      "description": "Был обманут в сделке, доказательств нет, но злоба растёт",
+      "_id": "pRA0jY9qZxPBPHcN",
+      "name": "",
+      "img": "icons/svg/d20-black.svg",
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.2.2",
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        13,
+        13
+      ],
+      "drawn": false,
+      "description": "Должен произнести речь/сделать выбор на людях и панически боится",
+      "_id": "v15YdQYyWEcEsTSm",
+      "name": "",
+      "img": "icons/svg/d20-black.svg",
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.2.2",
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        14,
+        14
+      ],
+      "drawn": false,
+      "description": "Его ребёнка взяли в ученики к тому, кому он не доверяет",
+      "_id": "QahlUl6iPlK6JK6S",
+      "name": "",
+      "img": "icons/svg/d20-black.svg",
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.2.2",
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        15,
+        15
+      ],
+      "drawn": false,
+      "description": "Тайно любит того, к кому по правилам подходить нельзя",
+      "_id": "vOrLRrChRQWCdmnq",
+      "name": "",
+      "img": "icons/svg/d20-black.svg",
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.2.2",
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        16,
+        16
+      ],
+      "drawn": false,
+      "description": "Узнал, что давно умерший родич, возможно, жив",
+      "_id": "B3qH3XPyAUTR8Y17",
+      "name": "",
+      "img": "icons/svg/d20-black.svg",
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.2.2",
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        17,
+        17
+      ],
+      "drawn": false,
+      "description": "Видит во сне незнакомое лицо и узнаёт это лицо наяву",
+      "_id": "3aUyu0ysWNgyoFc7",
+      "name": "",
+      "img": "icons/svg/d20-black.svg",
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.2.2",
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        18,
+        18
+      ],
+      "drawn": false,
+      "description": "Его имя внесено в чей-то список, и он не знает зачем",
+      "_id": "YHJlVzgQHeJpJOMz",
+      "name": "",
+      "img": "icons/svg/d20-black.svg",
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.2.2",
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        19,
+        19
+      ],
+      "drawn": false,
+      "description": "На пороге оставили корзину — внутри живое существо, нуждающееся в уходе",
+      "_id": "Xk6EupmaXtju6bsq",
+      "name": "",
+      "img": "icons/svg/d20-black.svg",
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.2.2",
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        20,
+        20
+      ],
+      "drawn": false,
+      "description": "Получил ценную посылку, предназначенную не ему",
+      "_id": "jJkRbn9GSkFUCnUO",
+      "name": "",
+      "img": "icons/svg/d20-black.svg",
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.2.2",
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        21,
+        21
+      ],
+      "drawn": false,
+      "description": "Нанят на работу, которая с каждым днём выглядит всё подозрительнее",
+      "_id": "okjKylFQm8HUHuh9",
+      "name": "",
+      "img": "icons/svg/d20-black.svg",
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.2.2",
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        22,
+        22
+      ],
+      "drawn": false,
+      "description": "Старый мастер обещал передать ремесло, но исчез на полпути",
+      "_id": "ZbCCnsHEgmx1GClD",
+      "name": "",
+      "img": "icons/svg/d20-black.svg",
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.2.2",
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        23,
+        23
+      ],
+      "drawn": false,
+      "description": "Лишился источника заработка из-за несчастного случая",
+      "_id": "WJkWyGeQi7nkggmd",
+      "name": "",
+      "img": "icons/svg/d20-black.svg",
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.2.2",
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        24,
+        24
+      ],
+      "drawn": false,
+      "description": "Ищет переводчика для письма на мёртвом/редком языке",
+      "_id": "qjxLYERQG6a3kqNA",
+      "name": "",
+      "img": "icons/svg/d20-black.svg",
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.2.2",
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        25,
+        25
+      ],
+      "drawn": false,
+      "description": "На него косо смотрят соседи после одного события, о котором он молчит",
+      "_id": "FNMuXSvbclYwHD6g",
+      "name": "",
+      "img": "icons/svg/d20-black.svg",
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.2.2",
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        26,
+        26
+      ],
+      "drawn": false,
+      "description": "Не может уснуть: что-то в стене скребётся с определённой периодичностью",
+      "_id": "6RAvLzapKh3rhRga",
+      "name": "",
+      "img": "icons/svg/d20-black.svg",
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.2.2",
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        27,
+        27
+      ],
+      "drawn": false,
+      "description": "Потерял голос/способность читать/писать после странного сна",
+      "_id": "aHblCY3eXcLKOXdq",
+      "name": "",
+      "img": "icons/svg/d20-black.svg",
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.2.2",
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        28,
+        28
+      ],
+      "drawn": false,
+      "description": "Ему снится, что он должен куда-то прийти в конкретный день",
+      "_id": "pQI6xYsDSAF4Dplq",
+      "name": "",
+      "img": "icons/svg/d20-black.svg",
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.2.2",
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        29,
+        29
+      ],
+      "drawn": false,
+      "description": "Его узнают незнакомцы и кланяются, но он не понимает почему",
+      "_id": "rYmWg1WjVAqGa71Q",
+      "name": "",
+      "img": "icons/svg/d20-black.svg",
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.2.2",
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        30,
+        30
+      ],
+      "drawn": false,
+      "description": "Вернулся из долгого отсутствия и обнаружил, что его считали мёртвым",
+      "_id": "2ZFabJAgH1LuKBcj",
+      "name": "",
+      "img": "icons/svg/d20-black.svg",
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.2.2",
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        31,
+        31
+      ],
+      "drawn": false,
+      "description": "Подобрал на дороге раненого незнакомца и теперь не знает, что с ним делать",
+      "_id": "eZgILGJIkdGKZAo6",
+      "name": "",
+      "img": "icons/svg/d20-black.svg",
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.2.2",
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        32,
+        32
+      ],
+      "drawn": false,
+      "description": "Должен доставить запечатанное сообщение, но курьер пропал",
+      "_id": "FUw7Xn0XpjFlmrDQ",
+      "name": "",
+      "img": "icons/svg/d20-black.svg",
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.2.2",
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        33,
+        33
+      ],
+      "drawn": false,
+      "description": "Кто-то подделывает его подпись/печать",
+      "_id": "mA0DokTKu30znZVX",
+      "name": "",
+      "img": "icons/svg/d20-black.svg",
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.2.2",
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        34,
+        34
+      ],
+      "drawn": false,
+      "description": "Родитель завещал загадку вместо имущества",
+      "_id": "eHAKzimhCzIiENEa",
+      "name": "",
+      "img": "icons/svg/d20-black.svg",
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.2.2",
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        34,
+        34
+      ],
+      "drawn": false,
+      "description": "Его дитя играется с вещью, которую он точно не покупал",
+      "_id": "3oT4IMtlpd2yGKV9",
+      "name": "",
+      "img": "icons/svg/d20-black.svg",
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.2.2",
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        35,
+        35
+      ],
+      "drawn": false,
+      "description": "Каждую ночь просыпается в другом месте дома, не помня, как там оказался",
+      "_id": "kxZnTbPukZdVqfeR",
+      "name": "",
+      "img": "icons/svg/d20-black.svg",
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.2.2",
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        36,
+        36
+      ],
+      "drawn": false,
+      "description": "Слышал, как двое шептались о нём, и теперь боится выходить",
+      "_id": "VYDOG5r4li4M1sEZ",
+      "name": "",
+      "img": "icons/svg/d20-black.svg",
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.2.2",
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        37,
+        37
+      ],
+      "drawn": false,
+      "description": "Видел то, чего по всем признакам не могло быть, и никто не верит",
+      "_id": "YucV91ZcyapMFWTR",
+      "name": "",
+      "img": "icons/svg/d20-black.svg",
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.2.2",
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        38,
+        38
+      ],
+      "drawn": false,
+      "description": "Потерял память на несколько дней и не знает, что делал",
+      "_id": "hEljpIpOYTQf3SLa",
+      "name": "",
+      "img": "icons/svg/d20-black.svg",
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.2.2",
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        39,
+        39
+      ],
+      "drawn": false,
+      "description": "Получил приглашение от того, кто умер много лет назад",
+      "_id": "GvAhzJA4iiEjOFEU",
+      "name": "",
+      "img": "icons/svg/d20-black.svg",
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.2.2",
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        40,
+        40
+      ],
+      "drawn": false,
+      "description": "Его рабочее место вдруг кто-то выкупил и ставит странные условия",
+      "_id": "OEPNLBQg1Ixndxga",
+      "name": "",
+      "img": "icons/svg/d20-black.svg",
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.2.2",
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        41,
+        41
+      ],
+      "drawn": false,
+      "description": "Нужно передать вещь тому, кого нельзя назвать вслух",
+      "_id": "ThxWvfmdluYqi2sl",
+      "name": "",
+      "img": "icons/svg/d20-black.svg",
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.2.2",
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        42,
+        42
+      ],
+      "drawn": false,
+      "description": "Чувствует, что его преследуют, но никого не видит",
+      "_id": "MulUMxl7HP85Fm47",
+      "name": "",
+      "img": "icons/svg/d20-black.svg",
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.2.2",
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        43,
+        43
+      ],
+      "drawn": false,
+      "description": "Его питомец стал вести себя враждебно без видимой причины",
+      "_id": "7HAS0vOT4uR2v7as",
+      "name": "",
+      "img": "icons/svg/d20-black.svg",
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.2.2",
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        44,
+        44
+      ],
+      "drawn": false,
+      "description": "В семье завёлся разлад из-за наследственной тайны",
+      "_id": "F0A0RUzOFUYuega3",
+      "name": "",
+      "img": "icons/svg/d20-black.svg",
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.2.2",
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        45,
+        45
+      ],
+      "drawn": false,
+      "description": "Узнал, что его труд приписывают другому",
+      "_id": "rXGPwMW97lfj1adq",
+      "name": "",
+      "img": "icons/svg/d20-black.svg",
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.2.2",
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        46,
+        46
+      ],
+      "drawn": false,
+      "description": "Обнаружил следы чужого пребывания в давно запертом помещении",
+      "_id": "e8OtRC3a4myGJowj",
+      "name": "",
+      "img": "icons/svg/d20-black.svg",
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.2.2",
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        47,
+        47
+      ],
+      "drawn": false,
+      "description": "Боится конкретного дня в календаре и не хочет говорить почему",
+      "_id": "jR7e5QQs53Wt7sgd",
+      "name": "",
+      "img": "icons/svg/d20-black.svg",
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.2.2",
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        48,
+        48
+      ],
+      "drawn": false,
+      "description": "Должен исполнить клятву, данную в детстве, и уже не помнит, кому",
+      "_id": "96ykCuspXe7YSVdY",
+      "name": "",
+      "img": "icons/svg/d20-black.svg",
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.2.2",
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        49,
+        49
+      ],
+      "drawn": false,
+      "description": "Его друг вернулся другим человеком после короткой поездки",
+      "_id": "0gg5FaYmOYHoEZMF",
+      "name": "",
+      "img": "icons/svg/d20-black.svg",
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.2.2",
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        50,
+        50
+      ],
+      "drawn": false,
+      "description": "Ему поручили присмотреть за существом/вещью, но не объяснили правила",
+      "_id": "49KC1U6Km23AwIAF",
+      "name": "",
+      "img": "icons/svg/d20-black.svg",
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.2.2",
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        51,
+        51
+      ],
+      "drawn": false,
+      "description": "Ему приснилось имя, и теперь он слышит его в разговорах вокруг",
+      "_id": "6uItwg3bOTcdz2xY",
+      "name": "",
+      "img": "icons/svg/d20-black.svg",
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.2.2",
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        52,
+        52
+      ],
+      "drawn": false,
+      "description": "Потерял кольцо/украшение, которое по поверью хранит род",
+      "_id": "y9WfVdmXpc8DurlQ",
+      "name": "",
+      "img": "icons/svg/d20-black.svg",
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.2.2",
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        53,
+        53
+      ],
+      "drawn": false,
+      "description": "Стал видеть цвета/знаки, которых раньше не замечал",
+      "_id": "sAUluT8EVO1tNbqt",
+      "name": "",
+      "img": "icons/svg/d20-black.svg",
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.2.2",
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        54,
+        54
+      ],
+      "drawn": false,
+      "description": "Просит пристанища для человека, за которым по слухам гонятся",
+      "_id": "4p1chDd0kKDMohko",
+      "name": "",
+      "img": "icons/svg/d20-black.svg",
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.2.2",
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        55,
+        55
+      ],
+      "drawn": false,
+      "description": "Должен выбрать между верностью семье и долгом перед общиной",
+      "_id": "fVIYEaEK2OXiPGwm",
+      "name": "",
+      "img": "icons/svg/d20-black.svg",
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.2.2",
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        56,
+        56
+      ],
+      "drawn": false,
+      "description": "Его обвинили в том, чего он не делал, и нет алиби",
+      "_id": "jpaAAu0puqMvosrY",
+      "name": "",
+      "img": "icons/svg/d20-black.svg",
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.2.2",
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        57,
+        57
+      ],
+      "drawn": false,
+      "description": "Собственная тень, как ему кажется, иногда запаздывает",
+      "_id": "s364V1SMB1fTn8jU",
+      "name": "",
+      "img": "icons/svg/d20-black.svg",
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.2.2",
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        58,
+        58
+      ],
+      "drawn": false,
+      "description": "Нужно тайно проводить кого-то в безопасное место и вернуться как ни в чём не бывало",
+      "_id": "ci29r5wv5Lcjrc50",
+      "name": "",
+      "img": "icons/svg/d20-black.svg",
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.2.2",
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        59,
+        59
+      ],
+      "drawn": false,
+      "description": "Видел, как кто-то уважаемый делал то, чего не должен был",
+      "_id": "BS6CJRpMlAUdMzFq",
+      "name": "",
+      "img": "icons/svg/d20-black.svg",
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.2.2",
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        60,
+        60
+      ],
+      "drawn": false,
+      "description": "Хочет извиниться перед тем, кого давно нет рядом",
+      "_id": "SdD9qpKq4ODN9M8M",
+      "name": "",
+      "img": "icons/svg/d20-black.svg",
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.2.2",
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        61,
+        61
+      ],
+      "drawn": false,
+      "description": "Его просили не открывать сундук/ящик/письмо, и он теперь не спит",
+      "_id": "PA1r09cG681KGkds",
+      "name": "",
+      "img": "icons/svg/d20-black.svg",
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.2.2",
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        62,
+        62
+      ],
+      "drawn": false,
+      "description": "Не может вспомнить лицо важного для него человека",
+      "_id": "zyMcmE1XhcRBoT3x",
+      "name": "",
+      "img": "icons/svg/d20-black.svg",
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.2.2",
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        63,
+        63
+      ],
+      "drawn": false,
+      "description": "Ему предложили большую сумму за небольшую, но неприятную услугу",
+      "_id": "30vn5LE1K4FS0S23",
+      "name": "",
+      "img": "icons/svg/d20-black.svg",
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.2.2",
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        64,
+        64
+      ],
+      "drawn": false,
+      "description": "Считает, что его еду кто-то портит",
+      "_id": "4eVTo4oUCGg6QvpW",
+      "name": "",
+      "img": "icons/svg/d20-black.svg",
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.2.2",
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        65,
+        65
+      ],
+      "drawn": false,
+      "description": "Получил предложение о браке/союзе, которое нельзя ни принять, ни отвергнуть",
+      "_id": "B3YR3zq7h1bVdocX",
+      "name": "",
+      "img": "icons/svg/d20-black.svg",
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.2.2",
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        66,
+        66
+      ],
+      "drawn": false,
+      "description": "Видит символ, появляющийся в разных местах на его пути",
+      "_id": "H8pNzq22AjhTtdc7",
+      "name": "",
+      "img": "icons/svg/d20-black.svg",
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.2.2",
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        67,
+        67
+      ],
+      "drawn": false,
+      "description": "Просыпается с синяками/порезами, которых не делал",
+      "_id": "FgBzrSnd1woZhtmH",
+      "name": "",
+      "img": "icons/svg/d20-black.svg",
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.2.2",
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        67,
+        67
+      ],
+      "drawn": false,
+      "description": "Его младший подражает ему во всём, и это его пугает",
+      "_id": "81KcQnTNc9ajeHPz",
+      "name": "",
+      "img": "icons/svg/d20-black.svg",
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.2.2",
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        68,
+        68
+      ],
+      "drawn": false,
+      "description": "Должен выступить свидетелем в неудобном деле",
+      "_id": "uTj6g4Dh25GyjYsU",
+      "name": "",
+      "img": "icons/svg/d20-black.svg",
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.2.2",
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        69,
+        69
+      ],
+      "drawn": false,
+      "description": "Был последним, кто видел пропавшего, и теперь под подозрением",
+      "_id": "UIjMpYyhyJwRTwGr",
+      "name": "",
+      "img": "icons/svg/d20-black.svg",
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.2.2",
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        70,
+        70
+      ],
+      "drawn": false,
+      "description": "Кто-то распускает о нём слухи, и слухи правдивы лишь наполовину",
+      "_id": "0IA7MRP0GextFAde",
+      "name": "",
+      "img": "icons/svg/d20-black.svg",
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.2.2",
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        71,
+        71
+      ],
+      "drawn": false,
+      "description": "Его обманом заставили подписать что-то, и он не помнит что",
+      "_id": "maELEVbDVgbqBEEU",
+      "name": "",
+      "img": "icons/svg/d20-black.svg",
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.2.2",
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        72,
+        72
+      ],
+      "drawn": false,
+      "description": "Получил ключ без замка",
+      "_id": "7enHye1oNvdnTaJR",
+      "name": "",
+      "img": "icons/svg/d20-black.svg",
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.2.2",
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        73,
+        73
+      ],
+      "drawn": false,
+      "description": "Нашёл записку в своих вещах, написанную его почерком, но не им",
+      "_id": "ahW8echZHMVBDsBW",
+      "name": "",
+      "img": "icons/svg/d20-black.svg",
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.2.2",
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        74,
+        74
+      ],
+      "drawn": false,
+      "description": "Ему кажется, что одно из его воспоминаний — чужое",
+      "_id": "u73pYVbPphhAVAzF",
+      "name": "",
+      "img": "icons/svg/d20-black.svg",
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.2.2",
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        75,
+        75
+      ],
+      "drawn": false,
+      "description": "Хочет найти учителя, но никто не берётся за обучение",
+      "_id": "0k9RvRkW2KMdgXZK",
+      "name": "",
+      "img": "icons/svg/d20-black.svg",
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.2.2",
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        76,
+        76
+      ],
+      "drawn": false,
+      "description": "Кто-то чужой знает о нём слишком личные вещи",
+      "_id": "LrWyt0kpdvwPqyQu",
+      "name": "",
+      "img": "icons/svg/d20-black.svg",
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.2.2",
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        77,
+        77
+      ],
+      "drawn": false,
+      "description": "Должен выбрать между двумя близкими, и оба требуют верности",
+      "_id": "dxFLGB7H7ZkTcuUc",
+      "name": "",
+      "img": "icons/svg/d20-black.svg",
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.2.2",
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        78,
+        78
+      ],
+      "drawn": false,
+      "description": "Нашёл на пороге мёртвое животное, уложенное аккуратно",
+      "_id": "PKuMxd5xbmBNYf8J",
+      "name": "",
+      "img": "icons/svg/d20-black.svg",
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.2.2",
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        79,
+        79
+      ],
+      "drawn": false,
+      "description": "Его просят помолчать о том, о чём он и так боится говорить",
+      "_id": "R66Hw00X8Tgp3TKP",
+      "name": "",
+      "img": "icons/svg/d20-black.svg",
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.2.2",
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        80,
+        80
+      ],
+      "drawn": false,
+      "description": "Вдруг стал бояться воды/огня/высоты без видимой причины",
+      "_id": "jaoTr1J67ATpQd2K",
+      "name": "",
+      "img": "icons/svg/d20-black.svg",
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.2.2",
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        81,
+        81
+      ],
+      "drawn": false,
+      "description": "Получил право на что-то большое и не знает, достоин ли",
+      "_id": "cvMjJYkT5ltTzeZl",
+      "name": "",
+      "img": "icons/svg/d20-black.svg",
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.2.2",
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        82,
+        82
+      ],
+      "drawn": false,
+      "description": "Должен навестить того, к кому не возвращался годами",
+      "_id": "Zb6gJDAIIdR8hHQQ",
+      "name": "",
+      "img": "icons/svg/d20-black.svg",
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.2.2",
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        83,
+        83
+      ],
+      "drawn": false,
+      "description": "Видит сны о месте, в котором никогда не был, и узнаёт детали",
+      "_id": "6rk7BS4uuy38erBP",
+      "name": "",
+      "img": "icons/svg/d20-black.svg",
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.2.2",
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        84,
+        84
+      ],
+      "drawn": false,
+      "description": "Его ремесло/торговля идёт слишком хорошо — и это пугает",
+      "_id": "ChORruH6qbsKuSEG",
+      "name": "",
+      "img": "icons/svg/d20-black.svg",
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.2.2",
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        85,
+        85
+      ],
+      "drawn": false,
+      "description": "Подобрал брошенный инструмент, и теперь он ему снится",
+      "_id": "PqLyVUM37oa2eXIZ",
+      "name": "",
+      "img": "icons/svg/d20-black.svg",
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.2.2",
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        86,
+        86
+      ],
+      "drawn": false,
+      "description": "Не может снять с себя вещь, которую недавно надел",
+      "_id": "bxKpivzUB45yTyUS",
+      "name": "",
+      "img": "icons/svg/d20-black.svg",
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.2.2",
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        87,
+        87
+      ],
+      "drawn": false,
+      "description": "Его ребёнок знает то, чего ребёнок знать не должен",
+      "_id": "mABR2QjdjYzDpP2K",
+      "name": "",
+      "img": "icons/svg/d20-black.svg",
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.2.2",
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        88,
+        88
+      ],
+      "drawn": false,
+      "description": "Старший в роду просит сохранить тайну, даже ценой свободы",
+      "_id": "AlRrRGVJFm1r2R3Q",
+      "name": "",
+      "img": "icons/svg/d20-black.svg",
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.2.2",
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        89,
+        89
+      ],
+      "drawn": false,
+      "description": "Встретил двойника и не уверен, кто из них настоящий",
+      "_id": "EdVeDHUHEqkinhUl",
+      "name": "",
+      "img": "icons/svg/d20-black.svg",
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.2.2",
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        90,
+        90
+      ],
+      "drawn": false,
+      "description": "Вчера похоронил кого-то и сегодня встретил его на улице",
+      "_id": "dvIe10q4a9fM4f5q",
+      "name": "",
+      "img": "icons/svg/d20-black.svg",
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.2.2",
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        91,
+        91
+      ],
+      "drawn": false,
+      "description": "Ему поручено вернуть долг, которого он не брал",
+      "_id": "lo3h7OPAYHTn5S1S",
+      "name": "",
+      "img": "icons/svg/d20-black.svg",
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.2.2",
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        92,
+        92
+      ],
+      "drawn": false,
+      "description": "Получил дар от незнакомца и теперь не знает, как отказаться",
+      "_id": "jRiDx8AdwNrDXH7K",
+      "name": "",
+      "img": "icons/svg/d20-black.svg",
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.2.2",
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        93,
+        93
+      ],
+      "drawn": false,
+      "description": "Слышит, как дом/стены отвечают ему на вопросы",
+      "_id": "Z2WJ77z4tdAEaIkn",
+      "name": "",
+      "img": "icons/svg/d20-black.svg",
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.2.2",
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        94,
+        94
+      ],
+      "drawn": false,
+      "description": "Должен решить: молчать дальше или признаться в старом поступке",
+      "_id": "lhNVtG1NqhpoywLO",
+      "name": "",
+      "img": "icons/svg/d20-black.svg",
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.2.2",
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        95,
+        95
+      ],
+      "drawn": false,
+      "description": "Обнаружил тайник в собственном жилище, которого раньше не видел",
+      "_id": "X6dd4gomKgcvCg41",
+      "name": "",
+      "img": "icons/svg/d20-black.svg",
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.2.2",
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        96,
+        96
+      ],
+      "drawn": false,
+      "description": "Ему кажется, что кто-то проживает его жизнь параллельно",
+      "_id": "li2VoV2ov5FVVuWk",
+      "name": "",
+      "img": "icons/svg/d20-black.svg",
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.2.2",
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        97,
+        97
+      ],
+      "drawn": false,
+      "description": "Потерял веру в то, во что верил всю жизнь, и боится последствий",
+      "_id": "APBesu4MmBJBXQye",
+      "name": "",
+      "img": "icons/svg/d20-black.svg",
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.2.2",
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        98,
+        98
+      ],
+      "drawn": false,
+      "description": "Нашёл у себя отметину, которую не помнит, чтобы получал",
+      "_id": "tYEUjZ9ti97QUp9W",
+      "name": "",
+      "img": "icons/svg/d20-black.svg",
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.2.2",
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        99,
+        99
+      ],
+      "drawn": false,
+      "description": "Боится, что не переживёт следующий холодный сезон один",
+      "_id": "qi8lsBc74Wckpo74",
+      "name": "",
+      "img": "icons/svg/d20-black.svg",
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.2.2",
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        100,
+        100
+      ],
+      "drawn": false,
+      "description": "Его попросили проводить умирающего в последний путь, и теперь он не может закрыть эту историю",
+      "_id": "BQ0Oep4IHva8LcII",
+      "name": "",
+      "img": "icons/svg/d20-black.svg",
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.2.2",
+        "lastModifiedBy": null
+      }
+    }
+  ],
+  "img": "icons/svg/d20-grey.svg",
+  "description": "",
+  "folder": "fgUzomXp6w3hBxCO",
+  "flags": {},
+  "_stats": {
+    "compendiumSource": "RollTable.ycgwJIHzdHHNr4Q2",
+    "duplicateSource": null,
+    "exportSource": {
+      "worldId": "osnovnoj-mir-dnd",
+      "uuid": "RollTable.ycgwJIHzdHHNr4Q2",
+      "coreVersion": "13.351",
+      "systemId": "dnd5e",
+      "systemVersion": "5.2.2"
+    },
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.2.2",
+    "createdTime": 1776437227221,
+    "modifiedTime": 1777225748619,
+    "lastModifiedBy": "SLYaIpZUpgpZEx9L"
+  },
+  "ownership": {
+    "default": 0
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "name": "Изменить имя у нескольких токенов",
+  "type": "script",
+  "author": "SLYaIpZUpgpZEx9L",
+  "img": "icons/svg/portal.svg",
+  "scope": "global",
+  "command": "(async () => {\n  const tokens = canvas.tokens.controlled;\n  if (!tokens.length) {\n    ui.notifications.warn(\"Сначала выбери хотя бы один токен!\");\n    return;\n  }\n\n  const newName = await new Promise((resolve) => {\n    new Dialog({\n      title: `Переименовать токены (${tokens.length})`,\n      content: `\n        <form>\n          <div class=\"form-group\">\n            <label>Новое имя токена:</label>\n            <input type=\"text\" name=\"tokenName\" autofocus />\n          </div>\n        </form>\n      `,\n      buttons: {\n        ok: {\n          icon: '<i class=\"fas fa-check\"></i>',\n          label: \"Применить\",\n          callback: (html) => resolve(html.find('[name=\"tokenName\"]').val())\n        },\n        cancel: {\n          icon: '<i class=\"fas fa-times\"></i>',\n          label: \"Отмена\",\n          callback: () => resolve(null)\n        }\n      },\n      default: \"ok\"\n    }).render(true);\n  });\n\n  if (newName === null) return;\n  if (!newName.trim()) {\n    ui.notifications.warn(\"Имя не может быть пустым.\");\n    return;\n  }\n\n  const updates = tokens.map((t) => ({ _id: t.id, name: newName }));\n  await canvas.scene.updateEmbeddedDocuments(\"Token\", updates);\n\n  ui.notifications.info(`Переименовано токенов: ${tokens.length} → \"${newName}\"`);\n})();",
+  "folder": "1dew8mS8hz2SzOtP",
+  "flags": {},
+  "_stats": {
+    "compendiumSource": "Macro.fbTIGFKoXWmK3cFd",
+    "duplicateSource": null,
+    "exportSource": {
+      "worldId": "osnovnoj-mir-dnd",
+      "uuid": "Macro.fbTIGFKoXWmK3cFd",
+      "coreVersion": "13.351",
+      "systemId": "dnd5e",
+      "systemVersion": "5.2.2"
+    },
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.2.2",
+    "createdTime": 1776429185289,
+    "modifiedTime": 1777226537419,
+    "lastModifiedBy": "SLYaIpZUpgpZEx9L"
+  },
+  "ownership": {
+    "default": 0
+  }
+}

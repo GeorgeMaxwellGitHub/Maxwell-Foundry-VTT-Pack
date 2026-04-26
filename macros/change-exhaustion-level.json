@@ -1,0 +1,30 @@
+{
+  "name": "Изменить уровень истощения",
+  "type": "script",
+  "author": "SLYaIpZUpgpZEx9L",
+  "img": "icons/svg/poison.svg",
+  "scope": "global",
+  "command": "(async () => {\n  // Собираем персонажей всех игроков (не-GM)\n  const playerUsers = game.users.filter(u => !u.isGM);\n  const seen = new Set();\n  const characters = [];\n\n  for (const user of playerUsers) {\n    const actor = user.character;\n    if (actor && actor.type === \"character\" && !seen.has(actor.id)) {\n      seen.add(actor.id);\n      characters.push({ actor, user });\n    }\n  }\n\n  // Подстраховка: добавим всех персонажей, у которых есть владелец-игрок\n  for (const actor of game.actors) {\n    if (actor.type !== \"character\" || seen.has(actor.id)) continue;\n    const hasPlayerOwner = game.users.some(u =>\n      !u.isGM && actor.testUserPermission(u, \"OWNER\")\n    );\n    if (hasPlayerOwner) {\n      seen.add(actor.id);\n      characters.push({ actor, user: null });\n    }\n  }\n\n  if (!characters.length) {\n    ui.notifications.warn(\"Не найдено персонажей игроков.\");\n    return;\n  }\n\n  // Сортируем по имени\n  characters.sort((a, b) => a.actor.name.localeCompare(b.actor.name, \"ru\"));\n\n  // Строим HTML\n  const rows = characters.map(({ actor, user }) => {\n    const current = Number(foundry.utils.getProperty(actor, \"system.attributes.exhaustion\") ?? 0);\n    const options = Array.from({ length: 7 }, (_, i) =>\n      `<option value=\"${i}\" ${i === current ? \"selected\" : \"\"}>${i}</option>`\n    ).join(\"\");\n    const img = actor.img || \"icons/svg/mystery-man.svg\";\n    const userLabel = user ? ` <span style=\"opacity:.6\">(${user.name})</span>` : \"\";\n    return `\n      <div class=\"form-group\" style=\"display:flex;align-items:center;gap:8px;margin:4px 0;\">\n        <img src=\"${img}\" width=\"32\" height=\"32\" style=\"border:0;border-radius:4px;flex:0 0 32px;object-fit:cover;\"/>\n        <label style=\"flex:1;margin:0;\">${actor.name}${userLabel}</label>\n        <select name=\"exh-${actor.id}\" style=\"flex:0 0 70px;\">${options}</select>\n      </div>\n    `;\n  }).join(\"\");\n\n  const content = `\n    <form>\n      <p style=\"margin-top:0;\">Выставь уровень истощения для каждого персонажа (0–6):</p>\n      ${rows}\n    </form>\n  `;\n\n  new Dialog({\n    title: \"Уровень истощения игроков\",\n    content,\n    buttons: {\n      apply: {\n        icon: '<i class=\"fas fa-check\"></i>',\n        label: \"Применить\",\n        callback: async (html) => {\n          const updates = [];\n          for (const { actor } of characters) {\n            const val = Number(html.find(`[name=\"exh-${actor.id}\"]`).val());\n            const current = Number(foundry.utils.getProperty(actor, \"system.attributes.exhaustion\") ?? 0);\n            if (val !== current) {\n              updates.push({ actor, val });\n            }\n          }\n          for (const { actor, val } of updates) {\n            await actor.update({ \"system.attributes.exhaustion\": val });\n          }\n          ui.notifications.info(`Обновлено персонажей: ${updates.length}`);\n        }\n      },\n      cancel: {\n        icon: '<i class=\"fas fa-times\"></i>',\n        label: \"Отмена\"\n      }\n    },\n    default: \"apply\"\n  }, { width: 460 }).render(true);\n})();",
+  "folder": "1dew8mS8hz2SzOtP",
+  "flags": {},
+  "_stats": {
+    "compendiumSource": "Macro.HM1kfmapubZ4RBKL",
+    "duplicateSource": null,
+    "exportSource": {
+      "worldId": "osnovnoj-mir-dnd",
+      "uuid": "Macro.HM1kfmapubZ4RBKL",
+      "coreVersion": "13.351",
+      "systemId": "dnd5e",
+      "systemVersion": "5.2.2"
+    },
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.2.2",
+    "createdTime": 1776429331934,
+    "modifiedTime": 1777225165381,
+    "lastModifiedBy": "SLYaIpZUpgpZEx9L"
+  },
+  "ownership": {
+    "default": 0
+  }
+}

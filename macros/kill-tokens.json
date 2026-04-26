@@ -1,0 +1,30 @@
+{
+  "name": "Убить токен(-ы)",
+  "type": "script",
+  "author": "SLYaIpZUpgpZEx9L",
+  "img": "icons/svg/skull.svg",
+  "scope": "global",
+  "command": "(async () => {\n  const tokens = canvas.tokens.controlled;\n  if (!tokens.length) {\n    ui.notifications.warn(\"Сначала выбери хотя бы один токен.\");\n    return;\n  }\n\n  // Подтверждение\n  const names = tokens.map(t => `<li>${t.name}</li>`).join(\"\");\n  const confirmed = await Dialog.confirm({\n    title: \"Подтверждение убийства\",\n    content: `\n      <p>Ты точно хочешь <b>убить</b> следующие токены (${tokens.length})?</p>\n      <p style=\"opacity:.7;margin:4px 0;\">HP будет обнулено, статус «Мёртв» наложен.</p>\n      <ul style=\"max-height:240px;overflow:auto;margin:8px 0;padding-left:20px;\">${names}</ul>\n    `,\n    yes: () => true,\n    no: () => false,\n    defaultYes: false\n  });\n\n  if (!confirmed) return;\n\n  // Ищем эффект \"Смерть/Мёртв\"\n  const deadStatus = CONFIG.statusEffects.find(e =>\n    e.id === \"dead\" || e.id === \"death\" ||\n    /dead|death|смерт|мертв|мёртв/i.test(game.i18n.localize(e.name ?? e.label ?? \"\"))\n  ) ?? CONFIG.statusEffects.find(e => e.id === \"dead\");\n\n  let killed = 0;\n\n  for (const token of tokens) {\n    const actor = token.actor;\n    if (!actor) continue;\n\n    // 1) Обнуляем HP (dnd5e)\n    const hpPath = \"system.attributes.hp.value\";\n    if (foundry.utils.hasProperty(actor, hpPath)) {\n      await actor.update({ [hpPath]: 0 });\n    }\n\n    // 2) Накладываем статус \"Мёртв\"\n    if (deadStatus) {\n      const already = actor.effects.some(e =>\n        e.statuses?.has(deadStatus.id) || e.flags?.core?.statusId === deadStatus.id\n      );\n      if (!already) {\n        if (typeof token.toggleEffect === \"function\") {\n          await token.toggleEffect(deadStatus, { active: true, overlay: true });\n        } else if (typeof token.document.toggleActiveEffect === \"function\") {\n          await token.document.toggleActiveEffect(deadStatus, { active: true, overlay: true });\n        } else {\n          await actor.createEmbeddedDocuments(\"ActiveEffect\", [{\n            name: game.i18n.localize(deadStatus.name ?? deadStatus.label ?? \"Dead\"),\n            icon: deadStatus.icon ?? deadStatus.img,\n            statuses: [deadStatus.id],\n            flags: { core: { statusId: deadStatus.id, overlay: true } }\n          }]);\n        }\n      }\n    } else {\n      ui.notifications.warn(\"Не найден статус-эффект 'Мёртв' в CONFIG.statusEffects.\");\n    }\n\n    killed++;\n  }\n\n  ui.notifications.info(`Убито токенов: ${killed}`);\n})();",
+  "folder": "1dew8mS8hz2SzOtP",
+  "flags": {},
+  "_stats": {
+    "compendiumSource": "Macro.zcYt4YnGl9vtyEJA",
+    "duplicateSource": null,
+    "exportSource": {
+      "worldId": "osnovnoj-mir-dnd",
+      "uuid": "Macro.zcYt4YnGl9vtyEJA",
+      "coreVersion": "13.351",
+      "systemId": "dnd5e",
+      "systemVersion": "5.2.2"
+    },
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.2.2",
+    "createdTime": 1776429440402,
+    "modifiedTime": 1777225245955,
+    "lastModifiedBy": "SLYaIpZUpgpZEx9L"
+  },
+  "ownership": {
+    "default": 0
+  }
+}

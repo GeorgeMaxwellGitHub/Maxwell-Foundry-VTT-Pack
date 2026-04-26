@@ -1,0 +1,30 @@
+{
+  "name": "Сделать токены враждебными",
+  "type": "script",
+  "author": "SLYaIpZUpgpZEx9L",
+  "img": "modules/game-icons-net/whitetransparent/attack-gauge.svg",
+  "scope": "global",
+  "command": "// Set selected tokens' disposition to Hostile\nif (!game.user.isGM) {\n  return ui.notifications.warn(\"Нужны права GM.\");\n}\n\nconst tokens = canvas.tokens.controlled;\nif (!tokens.length) {\n  return ui.notifications.info(\"Сначала выдели один или несколько токенов на сцене.\");\n}\n\n// Совместимость V10–V13\nconst HOSTILE = (foundry?.CONST?.TOKEN_DISPOSITIONS?.HOSTILE) ?? CONST.TOKEN_DISPOSITIONS.HOSTILE;\n\nconst updates = tokens.map(t => ({ _id: t.id, disposition: HOSTILE }));\n\nawait canvas.scene.updateEmbeddedDocuments(\"Token\", updates);\nui.notifications.info(`Установлено \"Враждебный\" для ${updates.length} токен(ов).`);",
+  "folder": "1dew8mS8hz2SzOtP",
+  "flags": {},
+  "_stats": {
+    "compendiumSource": "Macro.Zz9i7sIVipQoPXvt",
+    "duplicateSource": null,
+    "exportSource": {
+      "worldId": "osnovnoj-mir-dnd",
+      "uuid": "Macro.Zz9i7sIVipQoPXvt",
+      "coreVersion": "13.351",
+      "systemId": "dnd5e",
+      "systemVersion": "5.2.2"
+    },
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.2.2",
+    "createdTime": 1765719097947,
+    "modifiedTime": 1777225184962,
+    "lastModifiedBy": "SLYaIpZUpgpZEx9L"
+  },
+  "ownership": {
+    "default": 0
+  }
+}
